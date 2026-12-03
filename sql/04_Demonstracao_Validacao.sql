@@ -1,5 +1,5 @@
 -- =============================================================================
--- 04_Demonstracao_Validacao.sql — Roteiro de testes para apresentar ao professor
+-- 04_Demonstracao_Validacao.sql — Roteiro de testes
 -- Data Warehouse de NPS (PostgreSQL)
 --
 -- Pré-requisito: banco dw_nps carregado (01, 02, CSV importado e
